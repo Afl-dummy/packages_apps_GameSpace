@@ -86,4 +86,5 @@
     <!-- Danmaku Notification Mode -->
     <string name="danmaku_notification_mode_title">Modo de notificação Danmaku</string>
     <string name="danmaku_notification_mode_summary">Mostrar notificações enquanto o jogo estiver aberto</string>
+    <string name="gamespace_running">Game Space is running</string>
 </resources>
